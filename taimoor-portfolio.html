@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taimoor Saleem — SEO Specialist Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f4fb;--bg2:#e6e8f7;--card:#ffffff;--text:#151a3d;--mute:#53598a;--a:#4f46e5;--b:#e0409a;--line:#cfd3ee;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1432;--bg2:#161c47;--card:#1b2257;--text:#eceeff;--mute:#a4abdc;--a:#7aa2ff;--b:#ff7ab8;--line:#2b3375}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1432;--bg2:#161c47;--card:#1b2257;--text:#eceeff;--mute:#a4abdc;--a:#7aa2ff;--b:#ff7ab8;--line:#2b3375}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--text);font:400 17px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px;border-radius:6px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav b{font:800 20px "Bricolage Grotesque",sans-serif}
+nav div{display:flex;gap:22px;font-size:15px}
+nav a{text-decoration:none;color:var(--mute);transition:color .2s}nav a:hover{color:var(--text)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;padding:0 5vw;overflow:hidden;background:radial-gradient(ellipse at 75% 40%,var(--bg2),var(--bg) 70%)}
+#c{position:absolute;inset:0;width:100%;height:100%}
+.hero .txt{position:relative;z-index:2;max-width:640px;pointer-events:none}
+.hero .txt a{pointer-events:auto}
+.hero p.k{color:var(--mute);font-size:18px;margin-bottom:12px}
+h1{font-size:clamp(46px,9vw,112px);font-weight:800}
+h1 span{display:block;background:linear-gradient(100deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.d{max-width:46ch;margin:22px 0 30px;color:var(--mute);font-size:19px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:14px 26px;border-radius:999px;font-weight:500;text-decoration:none;border:1.5px solid var(--a);transition:transform .2s,box-shadow .2s}
+.btn.p{background:var(--a);color:#fff}
+@media (prefers-color-scheme:dark){.btn.p{color:#0f1432}}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px -8px var(--a)}
+section{padding:96px 5vw;max-width:1200px;margin:auto}
+h2{font-size:clamp(34px,5vw,56px);margin-bottom:34px}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
+.about p{color:var(--mute);max-width:60ch}.about p+p{margin-top:16px}
+.stats{display:grid;gap:14px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 24px}
+.stats b{font:800 34px "Bricolage Grotesque",sans-serif;color:var(--a)}
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skills span{padding:11px 20px;border:1px solid var(--line);background:var(--card);border-radius:999px;font-weight:500;transition:transform .2s,border-color .2s}
+.skills span:hover{transform:translateY(-4px) rotate(-2deg);border-color:var(--b)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px;perspective:1100px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;min-height:290px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;transform-style:preserve-3d;transition:transform .25s ease-out,box-shadow .25s;will-change:transform}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--a) 35%,transparent),transparent 55%);opacity:0;transition:opacity .25s}
+.card:hover{box-shadow:0 26px 50px -22px var(--a)}.card:hover::before{opacity:1}
+.card>*{position:relative;transform:translateZ(30px)}
+.card .t{font-size:14px;color:var(--b);font-weight:500;margin-bottom:8px}
+.card h3{font-size:28px;margin-bottom:10px}.card p{color:var(--mute);font-size:16px}
+.contact{text-align:center}
+.contact p{color:var(--mute);max-width:46ch;margin:0 auto 30px}
+.contact .btns{justify-content:center}
+footer{padding:30px 5vw;text-align:center;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.about{grid-template-columns:1fr}nav div{gap:14px}.hero{min-height:80vh}.hero .txt{margin-top:-8vh}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><b>Taimoor Saleem</b><div><a href="#about">About</a><a href="#work">Services</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<canvas id="c" aria-hidden="true"></canvas>
+<div class="txt">
+<p class="k">SEO specialist · On-page &amp; off-page</p>
+<h1>Taimoor <span>Saleem</span></h1>
+<p class="d">I help websites rank higher on Google with smart on-page optimization and strong off-page link building.</p>
+<div class="btns"><a class="btn p" href="#work">See my services</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+</header>
+
+<section id="about" class="about rv">
+<div>
+<h2>About me</h2>
+<p>I’m an SEO specialist who helps businesses get found online. I fix what’s on your website, and I build trust for it across the web, so search engines and customers both pick you.</p>
+<p>Every project starts with an audit and ends with a clear report, so you always see what changed and what it earned.</p>
+</div>
+<div class="stats">
+<div><b>3+</b><br>years in SEO</div>
+<div><b>50+</b><br>websites optimized</div>
+<div><b>500+</b><br>quality backlinks built</div>
+</div>
+</section>
+
+<section class="rv">
+<h2>Skills</h2>
+<div class="skills"><span>Keyword research</span><span>Technical SEO</span><span>Link building</span><span>Content strategy</span><span>Schema markup</span><span>Google Search Console</span><span>Google Analytics</span><span>Ahrefs</span><span>SEMrush</span><span>Screaming Frog</span></div>
+</section>
+
+<section id="work" class="rv">
+<h2>On-page &amp; off-page SEO</h2>
+<div class="grid">
+<article class="card"><div class="t">On-page SEO</div><h3>Keyword research</h3><p>Find the search terms real customers use, then match each one to the right page.</p></article>
+<article class="card"><div class="t">On-page SEO</div><h3>Content &amp; meta tags</h3><p>Titles, descriptions, headings and copy tuned to rank and earn clicks.</p></article>
+<article class="card"><div class="t">On-page SEO</div><h3>Technical SEO</h3><p>Faster pages, mobile fixes, schema markup, sitemaps and crawl-error cleanup.</p></article>
+<article class="card"><div class="t">Off-page SEO</div><h3>Link building</h3><p>High-quality backlinks from relevant, trusted websites in your niche.</p></article>
+<article class="card"><div class="t">Off-page SEO</div><h3>Guest posting &amp; outreach</h3><p>Articles and partnerships that put your brand on respected sites.</p></article>
+<article class="card"><div class="t">Off-page SEO</div><h3>Local &amp; brand signals</h3><p>Google Business Profile, citations, social profiles and brand mentions.</p></article>
+</div>
+</section>
+
+<section id="contact" class="contact rv">
+<h2>Let’s work together</h2>
+<p>Want more traffic and better rankings? Send me a message and I’ll reply soon.</p>
+<div class="btns"><a class="btn p" href="mailto:your@email.com">Email me</a><a class="btn" href="#">GitHub</a><a class="btn" href="#">LinkedIn</a></div>
+</section>
+
+<footer>© 2026 Taimoor Saleem</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// scroll reveal
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+// 3D tilt cards
+document.querySelectorAll('.card').forEach(function(c){
+ c.addEventListener('mousemove',function(e){if(reduce)return;var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+ c.style.transform='rotateY('+((x-.5)*16)+'deg) rotateX('+((.5-y)*16)+'deg) translateY(-6px)';c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%')});
+ c.addEventListener('mouseleave',function(){c.style.transform=''});
+});
+// three.js hero
+if(!window.THREE)return;
+var cv=document.getElementById('c'),dark=matchMedia('(prefers-color-scheme: dark)').matches;
+var ca=dark?0x7aa2ff:0x4f46e5,cb=dark?0xff7ab8:0xe0409a;
+var R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));
+var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(50,1,.1,100);C.position.z=7;
+var G=new THREE.Group();S.add(G);
+var core=new THREE.Mesh(new THREE.IcosahedronGeometry(1.7,1),new THREE.MeshBasicMaterial({color:ca,wireframe:true}));
+var knot=new THREE.Mesh(new THREE.TorusKnotGeometry(2.7,.12,160,16),new THREE.MeshBasicMaterial({color:cb,transparent:true,opacity:.75}));
+var inner=new THREE.Mesh(new THREE.OctahedronGeometry(.8),new THREE.MeshBasicMaterial({color:cb,wireframe:true}));
+G.add(core,knot,inner);
+var n=600,p=new Float32Array(n*3);for(var i=0;i<n*3;i++)p[i]=(Math.random()-.5)*20;
+var pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(p,3));
+var pts=new THREE.Points(pg,new THREE.PointsMaterial({color:ca,size:.04,transparent:true,opacity:.7}));S.add(pts);
+var mx=0,my=0,sy=0,wide=true;
+addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+addEventListener('scroll',function(){sy=Math.min(scrollY/innerHeight,1)},{passive:true});
+function fit(){var w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();wide=w>760;G.scale.setScalar(wide?1:.7);G.position.x=wide?3.2:0;G.position.y=wide?0:1.8}
+addEventListener('resize',function(){fit();if(reduce)R.render(S,C)});fit();
+var t=0;
+function loop(){t+=.01;
+ core.rotation.x=t*.6;core.rotation.y=t*.8;knot.rotation.x=t*.3;knot.rotation.y=-t*.4;inner.rotation.y=-t*1.4;inner.rotation.z=t;
+ G.rotation.y+=((mx*1.2)-G.rotation.y)*.05;G.rotation.x+=((my*.8)-G.rotation.x)*.05;
+ G.position.z=-sy*3;pts.rotation.y=t*.05+sy*.5;
+ R.render(S,C);requestAnimationFrame(loop)}
+if(reduce)R.render(S,C);else loop();
+})();
+</script>
+</body>
+</html>
